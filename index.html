@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emoji Calculator</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 25px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 10px 30px #0005;
+}
+
+h2 {
+    color: #243b55;
+}
+
+.display {
+    background: #f0f0f0;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 55px;
+    margin-bottom: 20px;
+    min-height: 65px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: none;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 25px;
+    cursor: pointer;
+    background: #e8efff;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #c8d8ff;
+    transform: scale(1.08);
+}
+
+.clear {
+    background: #ffcccc;
+}
+
+p {
+    color: #777;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="calculator">
+    <h2>😂 Emoji Calculator</h2>
+
+    <div class="display" id="display">😎</div>
+
+    <div class="buttons">
+        <button onclick="showEmoji('😂')">😂</button>
+        <button onclick="showEmoji('😍')">😍</button>
+        <button onclick="showEmoji('🔥')">🔥</button>
+        <button onclick="showEmoji('🥶')">🥶</button>
+        <button onclick="showEmoji('🤯')">🤯</button>
+        <button onclick="showEmoji('👻')">👻</button>
+        <button onclick="showEmoji('🚀')">🚀</button>
+        <button onclick="showEmoji('💀')">💀</button>
+        <button onclick="showEmoji('🤑')">🤑</button>
+        <button class="clear" onclick="clearDisplay()">🧹</button>
+        <button onclick="showEmoji('❤️')">❤️</button>
+        <button onclick="showEmoji('🤡')">🤡</button>
+    </div>
+
+    <p>Not a calculator. Just pure emoji madness! 🤣</p>
+</div>
+
+<script>
+function showEmoji(emoji) {
+    document.getElementById("display").innerText = emoji;
+}
+
+function clearDisplay() {
+    document.getElementById("display").innerText = "😎";
+}
+</script>
+
+</body>
+</html>
